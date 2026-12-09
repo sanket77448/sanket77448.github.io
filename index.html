@@ -28,19 +28,19 @@
   --body:'IBM Plex Sans',system-ui,sans-serif;
   --mono:'IBM Plex Mono',ui-monospace,monospace;
 
-  --t-xs:10.5px;
-  --t-sm:12px;
-  --t-base:13.5px;
-  --t-md:16px;
-  --t-lg:20px;
-  --t-xl:28px;
-  --t-2xl:42px;
+  --t-xs:12px;
+  --t-sm:13.5px;
+  --t-base:15px;
+  --t-md:17.5px;
+  --t-lg:22px;
+  --t-xl:30px;
+  --t-2xl:44px;
   --t-hero:clamp(56px,9vw,110px);
 
   --s-1:8px; --s-2:16px; --s-3:24px; --s-4:32px; --s-5:40px;
   --s-6:48px; --s-8:64px; --s-10:80px; --s-12:96px;
 
-  --radius:4px;
+  --radius:6px;
   --ease:cubic-bezier(.16,1,.3,1);
   --dur-fast:140ms;
   --dur:240ms;
@@ -59,7 +59,7 @@ a{color:inherit;text-decoration:none}
 button{font:inherit;color:inherit;background:none;border:none;cursor:pointer}
 code{font-family:var(--mono)}
 
-.shell{display:grid;grid-template-columns:240px 1fr;min-height:100vh}
+.shell{display:grid;grid-template-columns:250px 1fr;min-height:100vh}
 
 /* ===== RAIL ===== */
 .rail{
@@ -77,13 +77,13 @@ code{font-family:var(--mono)}
 }
 .rail-brand em{color:var(--signal);font-style:normal}
 .rail-brand small{
-  display:block;font-size:9.5px;color:var(--paper-faint);
+  display:block;font-size:10px;color:var(--paper-faint);
   letter-spacing:.12em;text-transform:uppercase;margin-top:4px;
 }
-.rail-nav{display:flex;flex-direction:column;gap:2px;flex:1}
+.rail-nav{display:flex;flex-direction:column;gap:4px;flex:1}
 .rail-link{
   display:flex;align-items:baseline;gap:10px;
-  padding:8px 10px;border-radius:var(--radius);
+  padding:10px 12px;border-radius:var(--radius);
   font-family:var(--mono);font-size:var(--t-xs);
   color:var(--paper-dim);
   border-left:2px solid transparent;
@@ -92,14 +92,8 @@ code{font-family:var(--mono)}
 }
 .rail-link:hover{color:var(--paper);background:rgba(237,232,222,.03)}
 .rail-link.active{color:var(--signal);border-left-color:var(--signal);background:var(--signal-dim)}
-.rail-link .idx{font-size:9.5px;color:var(--paper-faint);min-width:20px}
+.rail-link .idx{font-size:10px;color:var(--paper-faint);min-width:20px}
 .rail-link.active .idx{color:var(--signal)}
-.rail-foot{
-  padding-top:var(--s-3);border-top:1px solid var(--line);
-  font-family:var(--mono);font-size:9.5px;color:var(--paper-faint);
-  line-height:1.7;
-}
-.rail-foot b{color:var(--paper-dim);font-weight:500}
 
 .main{min-width:0}
 
@@ -110,7 +104,7 @@ code{font-family:var(--mono)}
   position:relative;
 }
 .phase:last-of-type{border-bottom:none}
-.phase-inner{max-width:960px;margin:0 auto}
+.phase-inner{max-width:1200px;margin:0 auto}
 
 .phase-label{
   display:flex;align-items:center;gap:12px;
@@ -132,8 +126,8 @@ h2.phase-title{
 }
 h2.phase-title em{font-style:italic;color:var(--signal)}
 .phase-note{
-  margin-top:var(--s-2);max-width:64ch;
-  color:var(--paper-dim);font-size:var(--t-base);line-height:1.75;
+  margin-top:var(--s-2);max-width:65ch;
+  color:var(--paper-dim);font-size:var(--t-md);line-height:1.75;
 }
 
 .reveal{opacity:0;transform:translateY(18px);transition:opacity var(--dur-slow) var(--ease),transform var(--dur-slow) var(--ease)}
@@ -141,7 +135,7 @@ h2.phase-title em{font-style:italic;color:var(--signal)}
 
 .btn{
   display:inline-flex;align-items:center;gap:8px;
-  padding:11px 20px;border-radius:var(--radius);
+  padding:12px 24px;border-radius:var(--radius);
   font-family:var(--mono);font-size:var(--t-sm);font-weight:500;
   transition:transform var(--dur-fast) var(--ease),background var(--dur-fast),color var(--dur-fast),border-color var(--dur-fast);
   cursor:pointer;text-decoration:none;
@@ -158,15 +152,15 @@ h2.phase-title em{font-style:italic;color:var(--signal)}
   border-bottom:1px solid var(--line);
   position:relative;overflow:hidden;
 }
-.hero-inner{max-width:960px;margin:0 auto}
+.hero-inner{max-width:1000px;margin:0 auto}
 .hero-kicker{
   display:inline-flex;align-items:center;gap:8px;
   font-family:var(--mono);font-size:var(--t-xs);
   color:var(--paper-dim);letter-spacing:.1em;text-transform:uppercase;
   border:1px solid var(--line);border-radius:999px;
-  padding:5px 13px;margin-bottom:var(--s-3);
+  padding:6px 14px;margin-bottom:var(--s-3);
 }
-.hero-kicker .dot{width:5px;height:5px;border-radius:50%;background:var(--signal);box-shadow:0 0 8px var(--signal);animation:pulse 2s infinite}
+.hero-kicker .dot{width:6px;height:6px;border-radius:50%;background:var(--signal);box-shadow:0 0 8px var(--signal);animation:pulse 2s infinite}
 @keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
 h1{
   font-family:var(--display);font-size:var(--t-hero);
@@ -174,16 +168,16 @@ h1{
 }
 h1 em{font-style:italic;color:var(--signal)}
 .hero-role{
-  font-family:var(--mono);font-size:var(--t-sm);
+  font-family:var(--mono);font-size:var(--t-md);
   color:var(--paper-dim);letter-spacing:.04em;margin-top:var(--s-2);
 }
 .hero-role b{color:var(--paper);font-weight:500}
 .hero-summary{
-  max-width:54ch;color:var(--paper-dim);margin-top:var(--s-3);
+  max-width:60ch;color:var(--paper-dim);margin-top:var(--s-3);
   font-size:var(--t-md);line-height:1.75;font-weight:300;
 }
 .hero-summary strong{color:var(--paper);font-weight:400}
-.hero-actions{display:flex;flex-wrap:wrap;gap:var(--s-1);margin-top:var(--s-4)}
+.hero-actions{display:flex;flex-wrap:wrap;gap:var(--s-2);margin-top:var(--s-4)}
 
 .stats{
   display:grid;grid-template-columns:repeat(4,1fr);
@@ -202,19 +196,19 @@ h1 em{font-style:italic;color:var(--signal)}
 }
 .stat b em{color:var(--signal);font-style:normal;font-family:var(--mono);font-size:var(--t-sm)}
 .stat span{
-  display:block;font-family:var(--mono);font-size:9.5px;
+  display:block;font-family:var(--mono);font-size:var(--t-xs);
   color:var(--paper-faint);text-transform:uppercase;
   letter-spacing:.1em;margin-top:8px;
 }
 
-/* ===== FILTER ===== */
+/* ===== FILTER & SKILLS ===== */
 .filters{
-  display:flex;flex-wrap:wrap;gap:6px;
+  display:flex;flex-wrap:wrap;gap:8px;
   margin:var(--s-4) 0 var(--s-3);
 }
 .filter{
   font-family:var(--mono);font-size:var(--t-xs);
-  padding:6px 14px;border-radius:var(--radius);
+  padding:8px 16px;border-radius:var(--radius);
   border:1px solid var(--line-strong);color:var(--paper-dim);
   transition:var(--dur-fast);letter-spacing:.04em;text-transform:uppercase;
   cursor:pointer;
@@ -225,32 +219,31 @@ h1 em{font-style:italic;color:var(--signal)}
   color:var(--ink);font-weight:600;
 }
 .catalog-count{
-  font-family:var(--mono);font-size:var(--t-xs);
+  font-family:var(--mono);font-size:var(--t-sm);
   color:var(--paper-faint);margin-bottom:var(--s-2);
 }
 .catalog-count b{color:var(--signal);font-weight:500}
 .catalog{
   display:grid;
-  grid-template-columns:repeat(auto-fill,minmax(240px,1fr));
-  gap:8px;
+  grid-template-columns:repeat(auto-fill,minmax(280px,1fr));
+  gap:12px;
 }
 .skill{
   border:1px solid var(--line);border-radius:var(--radius);
-  background:var(--ink-2);padding:12px 14px;
-  display:flex;flex-direction:column;gap:5px;
+  background:var(--ink-2);padding:16px;
+  display:flex;flex-direction:column;gap:6px;
   transition:border-color var(--dur-fast),background var(--dur-fast);
 }
 .skill:hover{border-color:var(--signal-line);background:var(--ink-3)}
 .skill[hidden]{display:none}
 .skill-top{display:flex;align-items:baseline;justify-content:space-between;gap:8px}
 .skill-name{
-  font-family:var(--mono);font-size:var(--t-xs);
+  font-family:var(--mono);font-size:var(--t-sm);
   color:var(--signal);font-weight:500;letter-spacing:.02em;
-  word-break:break-all;
 }
 .skill p{
-  font-family:var(--mono);font-size:10px;
-  color:var(--paper-dim);line-height:1.55;
+  font-family:var(--mono);font-size:var(--t-xs);
+  color:var(--paper-dim);line-height:1.6;
 }
 
 /* ===== CASES ===== */
@@ -267,41 +260,49 @@ h1 em{font-style:italic;color:var(--signal)}
   font-weight:600;letter-spacing:-.015em;line-height:1.25;
 }
 .sev{
-  font-family:var(--mono);font-size:9px;letter-spacing:.08em;
-  text-transform:uppercase;padding:2px 8px;border-radius:2px;
+  font-family:var(--mono);font-size:10px;letter-spacing:.08em;
+  text-transform:uppercase;padding:3px 9px;border-radius:3px;
   border:1px solid var(--danger);color:var(--danger);white-space:nowrap;
   flex-shrink:0;
 }
 .sev.high{border-color:var(--amber);color:var(--amber)}
 .case .surface{
   font-family:var(--mono);font-size:var(--t-xs);
-  color:var(--paper-faint);margin-top:4px;
+  color:var(--paper-faint);margin-top:6px;
 }
 .case .chain{
   font-family:var(--mono);font-size:var(--t-sm);
-  color:var(--paper-dim);margin-top:12px;line-height:1.65;
+  color:var(--paper-dim);margin-top:14px;line-height:1.65;
 }
 .case .detail{
   max-height:0;overflow:hidden;opacity:0;
   transition:max-height var(--dur) var(--ease),opacity var(--dur),margin var(--dur);
   font-size:var(--t-sm);color:var(--paper-dim);line-height:1.7;
 }
-.case.open .detail{max-height:320px;opacity:1;margin-top:12px;padding-top:12px;border-top:1px solid var(--line)}
+.case.open .detail{max-height:400px;opacity:1;margin-top:14px;padding-top:14px;border-top:1px solid var(--line)}
 .case .detail .outcome{
-  color:var(--signal);display:block;margin-top:8px;
+  color:var(--signal);display:block;margin-top:10px;
   font-family:var(--mono);font-size:var(--t-xs);
 }
 .case .expand{
   font-family:var(--mono);font-size:var(--t-xs);
-  color:var(--paper-faint);margin-top:10px;display:block;
+  color:var(--paper-faint);margin-top:12px;display:block;
 }
 .case-note{
-  margin-top:var(--s-3);padding:var(--s-2);
+  margin-top:var(--s-3);padding:var(--s-3);
   border:1px dashed var(--line);border-radius:var(--radius);
-  font-family:var(--mono);font-size:var(--t-xs);
-  color:var(--paper-faint);line-height:1.8;
+  background:rgba(255,92,53,0.03);
+  font-family:var(--mono);font-size:var(--t-sm);
+  color:var(--paper-dim);line-height:1.8;
 }
 .case-note b{color:var(--signal)}
+.case-note .more-count {
+  font-size: var(--t-lg);
+  color: var(--paper);
+  font-family: var(--display);
+  margin-bottom: var(--s-1);
+  display: block;
+}
 
 /* ===== TIMELINE ===== */
 .timeline{position:relative;margin-top:var(--s-4)}
@@ -312,46 +313,46 @@ h1 em{font-style:italic;color:var(--signal)}
 .job{position:relative;padding-left:var(--s-4);padding-bottom:var(--s-5)}
 .job:last-child{padding-bottom:0}
 .job::before{
-  content:'';position:absolute;left:-3px;top:7px;
-  width:7px;height:7px;border-radius:50%;
+  content:'';position:absolute;left:-4px;top:8px;
+  width:9px;height:9px;border-radius:50%;
   background:var(--ink);border:2px solid var(--signal);
 }
 .job-top{display:flex;flex-wrap:wrap;align-items:baseline;gap:var(--s-2);justify-content:space-between}
 .job h3{font-family:var(--display);font-size:var(--t-md);font-weight:600;letter-spacing:-.01em}
-.job .org{font-family:var(--mono);font-size:var(--t-xs);color:var(--signal);display:block;margin-top:2px}
-.job .when{font-family:var(--mono);font-size:var(--t-xs);color:var(--paper-faint);white-space:nowrap}
+.job .org{font-family:var(--mono);font-size:var(--t-sm);color:var(--signal);display:block;margin-top:4px}
+.job .when{font-family:var(--mono);font-size:var(--t-sm);color:var(--paper-faint);white-space:nowrap}
 .job ul{list-style:none;margin-top:var(--s-2);font-size:var(--t-sm);color:var(--paper-dim);line-height:1.75}
-.job li{position:relative;padding-left:15px;margin-bottom:5px}
+.job li{position:relative;padding-left:16px;margin-bottom:6px}
 .job li::before{content:'—';position:absolute;left:0;color:var(--paper-faint)}
 
 /* ===== WORKS ===== */
-.works{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:var(--s-2);margin-top:var(--s-4)}
+.works{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:var(--s-3);margin-top:var(--s-4)}
 .work{
   border-top:2px solid var(--signal);padding-top:var(--s-2);
   transition:border-color var(--dur-fast);
 }
 .work:hover{border-color:var(--paper)}
 .work .w-id{font-family:var(--mono);font-size:var(--t-xs);color:var(--paper-faint);letter-spacing:.08em}
-.work h3{font-family:var(--display);font-size:var(--t-md);font-weight:600;margin-top:4px;letter-spacing:-.01em}
-.work p{font-size:var(--t-sm);color:var(--paper-dim);line-height:1.7;margin-top:8px}
-.work .stack{display:flex;flex-wrap:wrap;gap:5px;margin-top:12px}
+.work h3{font-family:var(--display);font-size:var(--t-md);font-weight:600;margin-top:6px;letter-spacing:-.01em}
+.work p{font-size:var(--t-sm);color:var(--paper-dim);line-height:1.7;margin-top:10px}
+.work .stack{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
 .work .stack span{
-  font-family:var(--mono);font-size:9.5px;padding:2px 7px;
-  border-radius:2px;background:var(--signal-dim);
+  font-family:var(--mono);font-size:10.5px;padding:3px 8px;
+  border-radius:3px;background:var(--signal-dim);
   color:var(--signal);border:1px solid var(--signal-line);
 }
 
 /* ===== LISTS ===== */
 .two-col{display:grid;grid-template-columns:1fr 1fr;gap:var(--s-5);margin-top:var(--s-4)}
 .col-title{
-  font-family:var(--mono);font-size:var(--t-xs);
+  font-family:var(--mono);font-size:var(--t-sm);
   color:var(--signal);letter-spacing:.08em;text-transform:uppercase;
   margin-bottom:var(--s-1);font-weight:500;
 }
 .mini-list{list-style:none;font-family:var(--mono);font-size:var(--t-sm)}
 .mini-list li{
   display:flex;justify-content:space-between;gap:var(--s-2);
-  padding:9px 0;border-bottom:1px solid var(--line);
+  padding:12px 0;border-bottom:1px solid var(--line);
 }
 .mini-list li:last-child{border-bottom:none}
 .mini-list b{font-weight:400;color:var(--paper)}
@@ -359,7 +360,7 @@ h1 em{font-style:italic;color:var(--signal)}
 
 /* ===== CONTACT ===== */
 .contact-grid{
-  display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
   gap:var(--s-2);margin-top:var(--s-4);
 }
 .contact-item{
@@ -369,9 +370,9 @@ h1 em{font-style:italic;color:var(--signal)}
 }
 .contact-item:hover{border-color:var(--line-strong)}
 .contact-item small{
-  display:block;font-family:var(--mono);font-size:9.5px;
+  display:block;font-family:var(--mono);font-size:var(--t-xs);
   color:var(--paper-faint);text-transform:uppercase;
-  letter-spacing:.1em;margin-bottom:7px;
+  letter-spacing:.1em;margin-bottom:8px;
 }
 .contact-item a,.contact-item span{
   font-family:var(--mono);font-size:var(--t-sm);
@@ -380,40 +381,50 @@ h1 em{font-style:italic;color:var(--signal)}
 
 /* ===== FOOTER ===== */
 footer{
-  padding:var(--s-4) clamp(var(--s-3),5vw,var(--s-10));
+  padding:var(--s-5) clamp(var(--s-3),5vw,var(--s-10));
   font-family:var(--mono);font-size:var(--t-xs);
   color:var(--paper-faint);letter-spacing:.04em;
-  display:flex;flex-wrap:wrap;justify-content:space-between;gap:var(--s-2);
+  display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:var(--s-2);
   border-top:1px solid var(--line);
 }
-footer em{color:var(--signal);font-style:normal}
+footer b{color:var(--paper-dim);font-weight:500}
 
 /* ===== RESPONSIVE ===== */
-@media (max-width:820px){
+@media (max-width: 860px){
   .shell{grid-template-columns:1fr}
   .rail{
     position:sticky;top:0;height:auto;
     flex-direction:row;align-items:center;gap:var(--s-2);
-    padding:10px var(--s-2);
+    padding:12px var(--s-2);
     border-right:none;border-bottom:1px solid var(--line);
     overflow-x:auto;overflow-y:visible;
     z-index:100;
+    scrollbar-width: none;
   }
+  .rail::-webkit-scrollbar { display: none; }
   .rail-brand{padding-bottom:0;border-bottom:none;margin-bottom:0;white-space:nowrap}
   .rail-brand small{display:none}
-  .rail-nav{flex-direction:row;flex:0 0 auto;gap:2px}
-  .rail-link{padding:6px 10px;border-left:none;border-bottom:2px solid transparent;white-space:nowrap}
+  .rail-nav{flex-direction:row;flex:0 0 auto;gap:4px}
+  .rail-link{padding:8px 12px;border-left:none;border-bottom:2px solid transparent;white-space:nowrap}
   .rail-link.active{border-left-color:transparent;border-bottom-color:var(--signal)}
-  .rail-foot{display:none}
-  .phase{padding:var(--s-8) var(--s-2)}
-  .hero{padding:calc(var(--s-8) + var(--s-2)) var(--s-2) var(--s-8)}
+  
+  .phase{padding:var(--s-8) var(--s-3)}
+  .hero{padding:calc(var(--s-8) + var(--s-4)) var(--s-3) var(--s-8)}
+  
+  .two-col{grid-template-columns:1fr;gap:var(--s-4)}
+  .job-top{flex-direction:column;gap:4px}
+  .job .when{align-self:flex-start;}
+}
+@media (max-width: 600px){
   .stats{grid-template-columns:1fr 1fr}
   .stat:nth-child(2n){border-right:none}
   .stat{border-bottom:1px solid var(--line)}
   .stat:last-child{border-bottom:none}
-  .two-col{grid-template-columns:1fr}
   .catalog{grid-template-columns:1fr}
+  .works{grid-template-columns:1fr}
+  h1{letter-spacing:-.02em}
 }
+
 @media (prefers-reduced-motion:reduce){
   *{animation:none!important;transition:none!important}
   .reveal{opacity:1;transform:none}
@@ -427,25 +438,17 @@ footer em{color:var(--signal);font-style:normal}
   <aside class="rail">
     <div class="rail-brand">
       SM<em> / </em>VAPT
-      <small>Phase-driven portfolio</small>
+      <small>Penetration Tester</small>
     </div>
     <nav class="rail-nav">
-      <a class="rail-link" href="#recon"><span class="idx">01</span> Reconnaissance</a>
-      <a class="rail-link" href="#scanning"><span class="idx">02</span> Scanning</a>
-      <a class="rail-link" href="#web"><span class="idx">03</span> Web testing</a>
-      <a class="rail-link" href="#api"><span class="idx">04</span> API &amp; AI testing</a>
-      <a class="rail-link" href="#pentest"><span class="idx">05</span> Pentest</a>
-      <a class="rail-link" href="#hardening"><span class="idx">06</span> Hardening</a>
-      <a class="rail-link" href="#reporting"><span class="idx">07</span> Reporting</a>
+      <a class="rail-link" href="#recon"><span class="idx">01</span> Profile</a>
+      <a class="rail-link" href="#skills"><span class="idx">02</span> Skills</a>
+      <a class="rail-link" href="#findings"><span class="idx">03</span> Findings</a>
+      <a class="rail-link" href="#projects"><span class="idx">04</span> Projects</a>
+      <a class="rail-link" href="#experience"><span class="idx">05</span> Experience</a>
+      <a class="rail-link" href="#certs"><span class="idx">06</span> Certs</a>
+      <a class="rail-link" href="#contact"><span class="idx">07</span> Contact</a>
     </nav>
-    <div class="rail-foot">
-      <b>Built with</b><br>
-      security-audit<br>
-      ui-design-system<br>
-      frontend-design<br>
-      design-to-code<br>
-      accessibility-auditor
-    </div>
   </aside>
 
   <main class="main">
@@ -453,7 +456,7 @@ footer em{color:var(--signal);font-style:normal}
     <!-- HERO -->
     <section class="hero">
       <div class="hero-inner">
-        <div class="hero-kicker"><span class="dot"></span> open to junior pentester roles</div>
+        <div class="hero-kicker"><span class="dot"></span> Junior Penetration Tester @ CyberNexora</div>
         <h1>Sanket<br><em>Matholiya.</em></h1>
         <div class="hero-role"><b>Penetration Tester</b> · VAPT Engineer · Surat, IN</div>
         <p class="hero-summary">
@@ -464,7 +467,6 @@ footer em{color:var(--signal);font-style:normal}
         </p>
         <div class="hero-actions">
           <a href="mailto:sanketvmatholiya@gmail.com" class="btn btn-solid">Email me →</a>
-          <!-- Fixed CV Button -->
           <a href="Sanket_Matholiya_Resume.pdf" download="Sanket_Matholiya_Resume.pdf" target="_blank" class="btn btn-line">Download CV</a>
         </div>
 
@@ -481,7 +483,7 @@ footer em{color:var(--signal);font-style:normal}
     <section class="phase" id="recon">
       <span class="phase-num">01</span>
       <div class="phase-inner reveal">
-        <div class="phase-label">Phase 01 — Reconnaissance</div>
+        <div class="phase-label">Phase 01 — Profile</div>
         <h2 class="phase-title">Map the surface before <em>touching</em> it.</h2>
         <p class="phase-note">
           Security auditor working across web, API, AI/LLM, Android and network surfaces.
@@ -491,12 +493,12 @@ footer em{color:var(--signal);font-style:normal}
 
         <div class="two-col">
           <div>
-            <h3 class="col-title">Profile</h3>
+            <h3 class="col-title">Details</h3>
             <ul class="mini-list">
-              <li><b>Role</b><span>Penetration Tester · VAPT</span></li>
+              <li><b>Role</b><span>Junior Penetration Tester</span></li>
               <li><b>Focus</b><span>Web · API · LLM · Android · Network</span></li>
               <li><b>Location</b><span>Surat, Gujarat, IN</span></li>
-              <li><b>Availability</b><span>Open · remote &amp; relocation</span></li>
+              <li><b>Availability</b><span>Open for new opportunities</span></li>
             </ul>
           </div>
           <div>
@@ -513,201 +515,256 @@ footer em{color:var(--signal);font-style:normal}
     </section>
 
     <!-- PHASE 02 -->
-    <section class="phase" id="scanning">
+    <section class="phase" id="skills">
       <span class="phase-num">02</span>
       <div class="phase-inner reveal">
-        <div class="phase-label">Phase 02 — Skill catalog</div>
-        <h2 class="phase-title">Every skill I run, <em>filterable.</em></h2>
+        <div class="phase-label">Phase 02 — Skill Catalog</div>
+        <h2 class="phase-title">My offensive <em>capabilities.</em></h2>
         <p class="phase-note">
-          Security skills from the <code>davila7/claude-code-templates</code> repository,
-          plus the design and engineering skills used to build this page.
+          A comprehensive breakdown of my manual and automated testing skills. Deep focus on modern AI/LLM security, business logic flaws, and full OWASP Top 10 coverage across multiple surfaces.
         </p>
 
         <div class="filters" role="group" aria-label="Filter skills">
           <button class="filter" data-cat="all" aria-pressed="false">all</button>
-          <button class="filter" data-cat="security" aria-pressed="true">security</button>
-          <button class="filter" data-cat="creative-design" aria-pressed="false">design</button>
-          <button class="filter" data-cat="development" aria-pressed="false">dev</button>
-          <button class="filter" data-cat="ai-research" aria-pressed="false">ai</button>
+          <button class="filter" data-cat="ai" aria-pressed="true">ai / llm</button>
+          <button class="filter" data-cat="logic" aria-pressed="false">business logic</button>
+          <button class="filter" data-cat="web" aria-pressed="false">web</button>
+          <button class="filter" data-cat="api" aria-pressed="false">api</button>
+          <button class="filter" data-cat="network" aria-pressed="false">network</button>
+          <button class="filter" data-cat="mobile" aria-pressed="false">mobile</button>
+          <button class="filter" data-cat="cloud" aria-pressed="false">cloud</button>
+          <button class="filter" data-cat="tools" aria-pressed="false">tools</button>
         </div>
 
         <div class="catalog-count" id="catalogCount"></div>
 
         <div class="catalog" id="catalog">
-
-          <!-- SECURITY -->
-          <article class="skill" data-cat="security">
-            <div class="skill-top"><span class="skill-name">security-audit</span></div>
-            <p>Comprehensive audit workflow — web, API, pentest, scanning, hardening, compliance.</p>
+          
+          <!-- AI / LLM SKILLS -->
+          <article class="skill" data-cat="ai">
+            <div class="skill-top"><span class="skill-name">LLM01: Prompt Injection</span></div>
+            <p>Direct and indirect injection, overriding system prompts, and manipulating context windows.</p>
           </article>
-          <article class="skill" data-cat="security">
-            <div class="skill-top"><span class="skill-name">web-security-testing</span></div>
-            <p>OWASP Top 10 workflow — recon, injection, XSS, auth, access control, reporting.</p>
+          <article class="skill" data-cat="ai">
+            <div class="skill-top"><span class="skill-name">LLM02: Insecure Output Handling</span></div>
+            <p>Testing if LLM outputs are passed directly to browsers or shells without sanitization (XSS/RCE).</p>
           </article>
-          <article class="skill" data-cat="security">
-            <div class="skill-top"><span class="skill-name">owasp-security</span></div>
-            <p>Six OWASP standards: Top 10, ASVS, MASVS, API Top 10, Kubernetes, Agentic Apps.</p>
+          <article class="skill" data-cat="ai">
+            <div class="skill-top"><span class="skill-name">LLM03: Training Data Poisoning</span></div>
+            <p>Evaluating the integrity of training data and fine-tuning processes for backdoors.</p>
           </article>
-          <article class="skill" data-cat="security">
-            <div class="skill-top"><span class="skill-name">senior-security</span></div>
-            <p>Threat modeling, pentest automation, security architecture reference guides.</p>
+          <article class="skill" data-cat="ai">
+            <div class="skill-top"><span class="skill-name">LLM04: Model Denial of Service</span></div>
+            <p>Resource exhaustion attacks, context window flooding, and infinite loop triggers.</p>
           </article>
-          <article class="skill" data-cat="security">
-            <div class="skill-top"><span class="skill-name">senior-secops</span></div>
-            <p>Scanning, vulnerability assessment, compliance checking, operations toolkit.</p>
+          <article class="skill" data-cat="ai">
+            <div class="skill-top"><span class="skill-name">LLM05: Supply Chain Vulnerabilities</span></div>
+            <p>Testing third-party plugins, pre-trained models, and MCP servers for malicious payloads.</p>
           </article>
-          <article class="skill" data-cat="security">
-            <div class="skill-top"><span class="skill-name">vulnerability-scanner</span></div>
-            <p>OWASP 2025, supply chain security, attack surface mapping, risk prioritization.</p>
+          <article class="skill" data-cat="ai">
+            <div class="skill-top"><span class="skill-name">LLM06: Sensitive Info Disclosure</span></div>
+            <p>Extracting PII, API keys, or system prompts via clever conversational prompting.</p>
           </article>
-          <article class="skill" data-cat="security">
-            <div class="skill-top"><span class="skill-name">sql-injection-testing</span></div>
-            <p>SQL injection detection, exploitation, database enumeration, credential extraction.</p>
+          <article class="skill" data-cat="ai">
+            <div class="skill-top"><span class="skill-name">LLM07: Insecure Plugin Design</span></div>
+            <p>Abusing poorly validated function calls (e.g., forcing an agent to delete files or query databases).</p>
           </article>
-          <article class="skill" data-cat="security">
-            <div class="skill-top"><span class="skill-name">xss-html-injection</span></div>
-            <p>Reflected, stored and DOM-based XSS testing plus filter bypass.</p>
+          <article class="skill" data-cat="ai">
+            <div class="skill-top"><span class="skill-name">LLM08: Excessive Agency</span></div>
+            <p>Testing autonomous agents for overly permissive permissions (e.g., read/write access to production).</p>
           </article>
-          <article class="skill" data-cat="security">
-            <div class="skill-top"><span class="skill-name">broken-authentication</span></div>
-            <p>Credential stuffing, brute-force protection, session management, MFA.</p>
+          <article class="skill" data-cat="ai">
+            <div class="skill-top"><span class="skill-name">LLM09: Overreliance & Hallucinations</span></div>
+            <p>Forcing the AI to generate dangerous code or false medical/legal advice.</p>
           </article>
-          <article class="skill" data-cat="security">
-            <div class="skill-top"><span class="skill-name">idor-testing</span></div>
-            <p>Horizontal and vertical privilege escalation, insecure direct object references.</p>
+          <article class="skill" data-cat="ai">
+            <div class="skill-top"><span class="skill-name">LLM10: Model Theft</span></div>
+            <p>Extracting proprietary model weights or logic via API interrogation.</p>
           </article>
-          <article class="skill" data-cat="security">
-            <div class="skill-top"><span class="skill-name">file-path-traversal</span></div>
-            <p>Directory traversal testing, path normalization bypass, unauthorized file access.</p>
-          </article>
-          <article class="skill" data-cat="security">
-            <div class="skill-top"><span class="skill-name">burp-suite-testing</span></div>
-            <p>Burp Suite Pro workflow — interception, repeater, intruder, scanner, extensions.</p>
-          </article>
-          <article class="skill" data-cat="security">
-            <div class="skill-top"><span class="skill-name">api-security-testing</span></div>
-            <p>API endpoint enumeration, auth/authz, rate limiting, input validation, errors.</p>
-          </article>
-          <article class="skill" data-cat="security">
-            <div class="skill-top"><span class="skill-name">api-fuzzing-bug-bounty</span></div>
-            <p>API fuzzing for bug bounty — parameter fuzzing, edge cases, crash detection.</p>
-          </article>
-          <article class="skill" data-cat="security">
-            <div class="skill-top"><span class="skill-name">api-security-best-practices</span></div>
-            <p>Security headers, CSP, HSTS, X-Frame-Options, referrer policy audit.</p>
-          </article>
-          <article class="skill" data-cat="security">
-            <div class="skill-top"><span class="skill-name">pentest-checklist</span></div>
-            <p>Pentest planning, scoping, rules of engagement, execution checklist.</p>
-          </article>
-          <article class="skill" data-cat="security">
-            <div class="skill-top"><span class="skill-name">pentest-commands</span></div>
-            <p>Reference command set — recon, enumeration, exploitation, post-exploitation.</p>
-          </article>
-          <article class="skill" data-cat="security">
-            <div class="skill-top"><span class="skill-name">ethical-hacking-methodology</span></div>
-            <p>End-to-end process — planning, recon, exploitation, reporting.</p>
-          </article>
-          <article class="skill" data-cat="security">
-            <div class="skill-top"><span class="skill-name">metasploit-framework</span></div>
-            <p>Metasploit module usage, payload delivery, session handling, post-exploitation.</p>
-          </article>
-          <article class="skill" data-cat="security">
-            <div class="skill-top"><span class="skill-name">shodan-reconnaissance</span></div>
-            <p>Shodan queries, exposed service discovery, geographic and vulnerability filters.</p>
-          </article>
-          <article class="skill" data-cat="security">
-            <div class="skill-top"><span class="skill-name">active-directory-attacks</span></div>
-            <p>AD enumeration, Kerberoasting, ACL abuse, privilege escalation paths.</p>
-          </article>
-          <article class="skill" data-cat="security">
-            <div class="skill-top"><span class="skill-name">linux-privilege-escalation</span></div>
-            <p>SUID, cron, capabilities, kernel exploits, misconfiguration escalation.</p>
-          </article>
-          <article class="skill" data-cat="security">
-            <div class="skill-top"><span class="skill-name">windows-privilege-escalation</span></div>
-            <p>Token abuse, service misconfig, registry, UAC bypass, credential harvesting.</p>
-          </article>
-          <article class="skill" data-cat="security">
-            <div class="skill-top"><span class="skill-name">cloud-penetration-testing</span></div>
-            <p>AWS, Azure, GCP recon, IAM abuse, storage exposure, privilege escalation.</p>
-          </article>
-          <article class="skill" data-cat="security">
-            <div class="skill-top"><span class="skill-name">wireshark-analysis</span></div>
-            <p>Packet capture analysis, protocol dissection, traffic-based vulnerability discovery.</p>
-          </article>
-          <article class="skill" data-cat="security">
-            <div class="skill-top"><span class="skill-name">wordpress-penetration-testing</span></div>
-            <p>WPScan, plugin enumeration, theme vulnerabilities, admin takeover paths.</p>
-          </article>
-          <article class="skill" data-cat="security">
-            <div class="skill-top"><span class="skill-name">security-threat-model</span></div>
-            <p>STRIDE, attack trees, trust boundaries, threat enumeration and prioritization.</p>
-          </article>
-          <article class="skill" data-cat="security">
-            <div class="skill-top"><span class="skill-name">npm-supply-chain-check</span></div>
-            <p>Dependency audit, typosquatting detection, malicious package identification.</p>
+          <article class="skill" data-cat="ai">
+            <div class="skill-top"><span class="skill-name">RAG Poisoning</span></div>
+            <p>Injecting malicious documents into Retrieval-Augmented Generation vector databases.</p>
           </article>
 
-          <!-- CREATIVE DESIGN -->
-          <article class="skill" data-cat="creative-design">
-            <div class="skill-top"><span class="skill-name">ui-design-system</span></div>
-            <p>Design token generation, component architecture, 8pt grid, type scale, accessibility.</p>
+          <!-- BUSINESS LOGIC -->
+          <article class="skill" data-cat="logic">
+            <div class="skill-top"><span class="skill-name">Price Manipulation</span></div>
+            <p>Tampering with client-side prices, currency confusion, and negative quantity injection.</p>
           </article>
-          <article class="skill" data-cat="creative-design">
-            <div class="skill-top"><span class="skill-name">frontend-design</span></div>
-            <p>Distinctive, production-grade interfaces that avoid generic AI aesthetics.</p>
+          <article class="skill" data-cat="logic">
+            <div class="skill-top"><span class="skill-name">Payment Bypass</span></div>
+            <p>Bypassing multi-step checkouts, race conditions on payment verification, and API tampering.</p>
           </article>
-          <article class="skill" data-cat="creative-design">
-            <div class="skill-top"><span class="skill-name">design-to-code</span></div>
-            <p>Production-ready TypeScript and Tailwind from design references.</p>
+          <article class="skill" data-cat="logic">
+            <div class="skill-top"><span class="skill-name">Workflow & State Abuse</span></div>
+            <p>Skipping mandatory steps, forced browsing, and bypassing approval chains.</p>
           </article>
-          <article class="skill" data-cat="creative-design">
-            <div class="skill-top"><span class="skill-name">accessibility-auditor</span></div>
-            <p>WCAG compliance, keyboard navigation, screen reader testing, contrast audit.</p>
-          </article>
-          <article class="skill" data-cat="creative-design">
-            <div class="skill-top"><span class="skill-name">canvas-design</span></div>
-            <p>Canvas-based visual design, generative art, animation primitives.</p>
+          <article class="skill" data-cat="logic">
+            <div class="skill-top"><span class="skill-name">Inventory Denial of Service</span></div>
+            <p>Locking items in carts maliciously, causing stock exhaustion for legitimate users.</p>
           </article>
 
-          <!-- DEVELOPMENT -->
-          <article class="skill" data-cat="development">
-            <div class="skill-top"><span class="skill-name">security-compliance</span></div>
-            <p>NIST CSF, SOC2, ISO27001, GDPR, HIPAA, PCI-DSS compliance engineering.</p>
+          <!-- WEB SKILLS -->
+          <article class="skill" data-cat="web">
+            <div class="skill-top"><span class="skill-name">Authentication Bypass</span></div>
+            <p>OTP brute-force, response manipulation, session fixation, and broken password resets.</p>
           </article>
-          <article class="skill" data-cat="development">
-            <div class="skill-top"><span class="skill-name">code-review</span></div>
-            <p>Structured code review workflow — correctness, security, maintainability.</p>
+          <article class="skill" data-cat="web">
+            <div class="skill-top"><span class="skill-name">IDOR & Access Control</span></div>
+            <p>Horizontal/vertical privilege escalation, forced browsing to admin panels.</p>
           </article>
-          <article class="skill" data-cat="development">
-            <div class="skill-top"><span class="skill-name">documentation-templates</span></div>
-            <p>README structure, API docs, architecture decision records.</p>
+          <article class="skill" data-cat="web">
+            <div class="skill-top"><span class="skill-name">Cross-Site Scripting (XSS)</span></div>
+            <p>Reflected, Stored, DOM-based, and blind XSS. Filter bypass and payload encoding.</p>
+          </article>
+          <article class="skill" data-cat="web">
+            <div class="skill-top"><span class="skill-name">SQL Injection (SQLi)</span></div>
+            <p>Error-based, Union, Blind, and Time-based SQLi. Database enumeration and data exfiltration.</p>
+          </article>
+          <article class="skill" data-cat="web">
+            <div class="skill-top"><span class="skill-name">Server-Side Request Forgery (SSRF)</span></div>
+            <p>Internal network scanning, cloud metadata exposure (AWS/Azure), and bypassing allowlists.</p>
+          </article>
+          <article class="skill" data-cat="web">
+            <div class="skill-top"><span class="skill-name">XXE Injection</span></div>
+            <p>XML External Entity attacks for local file inclusion and SSRF.</p>
+          </article>
+          <article class="skill" data-cat="web">
+            <div class="skill-top"><span class="skill-name">Cross-Site Request Forgery (CSRF)</span></div>
+            <p>Testing state-changing requests lacking anti-CSRF tokens.</p>
+          </article>
+          <article class="skill" data-cat="web">
+            <div class="skill-top"><span class="skill-name">File Upload Vulnerabilities</span></div>
+            <p>Webshell uploading, MIME-type bypass, magic byte manipulation, and path traversal.</p>
+          </article>
+          <article class="skill" data-cat="web">
+            <div class="skill-top"><span class="skill-name">HTTP Request Smuggling</span></div>
+            <p>CL.TE and TE.CL desync attacks to bypass front-end controls.</p>
+          </article>
+          <article class="skill" data-cat="web">
+            <div class="skill-top"><span class="skill-name">Race Conditions</span></div>
+            <p>Exploiting time-of-check to time-of-use (TOCTOU) flaws in concurrent requests.</p>
           </article>
 
-          <!-- AI RESEARCH -->
-          <article class="skill" data-cat="ai-research">
-            <div class="skill-top"><span class="skill-name">ai-maestro</span></div>
-            <p>Agent orchestration suite — six skills for multi-agent workflow design.</p>
+          <!-- API SKILLS -->
+          <article class="skill" data-cat="api">
+            <div class="skill-top"><span class="skill-name">BOLA / BFLA</span></div>
+            <p>Broken Object Level Authorization and Broken Function Level Authorization (API Top 10).</p>
           </article>
-          <article class="skill" data-cat="ai-research">
-            <div class="skill-top"><span class="skill-name">milvus-retrieval</span></div>
-            <p>Vector retrieval, RAG pipeline design, embedding storage and query.</p>
+          <article class="skill" data-cat="api">
+            <div class="skill-top"><span class="skill-name">Mass Assignment</span></div>
+            <p>Injecting hidden parameters to modify roles, prices, or internal flags.</p>
+          </article>
+          <article class="skill" data-cat="api">
+            <div class="skill-top"><span class="skill-name">JWT & OAuth Flaws</span></div>
+            <p>Algorithm confusion, none-alg attacks, weak secrets, and open redirects in OAuth flows.</p>
+          </article>
+          <article class="skill" data-cat="api">
+            <div class="skill-top"><span class="skill-name">GraphQL Testing</span></div>
+            <p>Introspection abuse, deeply nested queries (DoS), and broken object-level auth.</p>
+          </article>
+
+          <!-- NETWORK -->
+          <article class="skill" data-cat="network">
+            <div class="skill-top"><span class="skill-name">Active Directory</span></div>
+            <p>Kerberoasting, AS-REP roasting, ACL abuse, and BloodHound enumeration.</p>
+          </article>
+          <article class="skill" data-cat="network">
+            <div class="skill-top"><span class="skill-name">Pivoting & Tunneling</span></div>
+            <p>Chisel, Ligolo, SSH tunneling, and SOCKS proxies to bypass network segmentation.</p>
+          </article>
+          <article class="skill" data-cat="network">
+            <div class="skill-top"><span class="skill-name">Privilege Escalation</span></div>
+            <p>Linux (SUID, Cron, Kernel) and Windows (Token abuse, UAC bypass, Unquoted paths).</p>
+          </article>
+          <article class="skill" data-cat="network">
+            <div class="skill-top"><span class="skill-name">Wireless Attacks</span></div>
+            <p>WPA/WPA2 handshake capture, evil twin, and deauthentication attacks.</p>
+          </article>
+
+          <!-- MOBILE -->
+          <article class="skill" data-cat="mobile">
+            <div class="skill-top"><span class="skill-name">Android Pentesting</span></div>
+            <p>APK decompilation, Frida hooking, SSL pinning bypass, and root detection bypass.</p>
+          </article>
+          <article class="skill" data-cat="mobile">
+            <div class="skill-top"><span class="skill-name">iOS Pentesting</span></div>
+            <p>IPA analysis, binary inspection, and dynamic runtime manipulation (Objection).</p>
+          </article>
+
+          <!-- CLOUD -->
+          <article class="skill" data-cat="cloud">
+            <div class="skill-top"><span class="skill-name">AWS & Azure Security</span></div>
+            <p>IAM misconfigurations, S3 bucket exposure, and metadata SSRF exploitation.</p>
+          </article>
+
+          <!-- TOOLS -->
+          <article class="skill" data-cat="tools">
+            <div class="skill-top"><span class="skill-name">Burp Suite Pro</span></div>
+            <p>The industry standard for web interception, repeater, intruder, and extensions (BApp Store).</p>
+          </article>
+          <article class="skill" data-cat="tools">
+            <div class="skill-top"><span class="skill-name">Nmap & Masscan</span></div>
+            <p>Network mapping, port scanning, service version detection, and NSE scripting.</p>
+          </article>
+          <article class="skill" data-cat="tools">
+            <div class="skill-top"><span class="skill-name">Metasploit Framework</span></div>
+            <p>Exploitation, payload delivery (Meterpreter), and post-exploitation modules.</p>
+          </article>
+          <article class="skill" data-cat="tools">
+            <div class="skill-top"><span class="skill-name">ffuf & Gobuster</span></div>
+            <p>High-speed directory, subdomain, and parameter fuzzing.</p>
+          </article>
+          <article class="skill" data-cat="tools">
+            <div class="skill-top"><span class="skill-name">Nuclei</span></div>
+            <p>Template-based vulnerability scanning for fast, reliable CVE detection.</p>
+          </article>
+          <article class="skill" data-cat="tools">
+            <div class="skill-top"><span class="skill-name">SQLmap</span></div>
+            <p>Automated SQL injection detection and database exploitation.</p>
+          </article>
+          <article class="skill" data-cat="tools">
+            <div class="skill-top"><span class="skill-name">Wireshark & Tcpdump</span></div>
+            <p>Deep packet inspection, PCAP analysis, and protocol dissection.</p>
+          </article>
+          <article class="skill" data-cat="tools">
+            <div class="skill-top"><span class="skill-name">Amass & Sublist3r</span></div>
+            <p>OSINT and subdomain enumeration for mapping the attack surface.</p>
+          </article>
+          <article class="skill" data-cat="tools">
+            <div class="skill-top"><span class="skill-name">Hydra & Medusa</span></div>
+            <p>Fast network logon crackers for passwords and credentials.</p>
+          </article>
+          <article class="skill" data-cat="tools">
+            <div class="skill-top"><span class="skill-name">Hashcat & John the Ripper</span></div>
+            <p>Offline password hash cracking (GPU accelerated).</p>
+          </article>
+          <article class="skill" data-cat="tools">
+            <div class="skill-top"><span class="skill-name">Impacket & NetExec</span></div>
+            <p>Windows/AD exploitation scripts (psexec, wmiexec, smbclient).</p>
+          </article>
+          <article class="skill" data-cat="tools">
+            <div class="skill-top"><span class="skill-name">Frida & Objection</span></div>
+            <p>Dynamic instrumentation for mobile app security testing.</p>
+          </article>
+          <article class="skill" data-cat="tools">
+            <div class="skill-top"><span class="skill-name">Garak & PyRIT</span></div>
+            <p>Specialized automated prompt injection and LLM red-teaming tools.</p>
           </article>
 
         </div>
       </div>
     </section>
 
-    <!-- PHASE 03 — WEB -->
-    <section class="phase" id="web">
+    <!-- PHASE 03 — FINDINGS -->
+    <section class="phase" id="findings">
       <span class="phase-num">03</span>
       <div class="phase-inner reveal">
-        <div class="phase-label">Phase 03 — Web application testing</div>
+        <div class="phase-label">Phase 03 — Vulnerabilities Found</div>
         <h2 class="phase-title">Where the <em>chains</em> live.</h2>
         <p class="phase-note">
-          Selected findings from client engagements. Anonymised under NDA.
-          Click any card to expand the chain and remediation.
+          Selected critical and high findings from recent client engagements. Anonymised under NDA.
+          <strong>These represent a small sample</strong> of the total vulnerabilities discovered, especially regarding complex Business Logic flaws.
         </p>
 
         <div class="cases">
@@ -721,8 +778,7 @@ footer em{color:var(--signal);font-style:normal}
             <div class="chain">response manipulation + OTP brute-force → authentication bypass → full ATO</div>
             <div class="detail">
               Client-side OTP validation with no server-side session binding. Response manipulation
-              bypassed verification; insufficient rate limiting allowed brute-force.
-              Any user account was reachable.
+              bypassed verification; insufficient rate limiting allowed brute-force. Any user account was reachable.
               <span class="outcome">→ fix: server-side OTP binding, per-user rate limiting, session invalidation on failure</span>
             </div>
             <span class="expand">click to expand</span>
@@ -738,8 +794,7 @@ footer em{color:var(--signal);font-style:normal}
             <div class="detail">
               Authorization enforced client-side — manipulating the response returned admin UI to a
               standard user. Exposed admin subdomain leaked sensitive data, and an internal developer
-              portal was reachable via misconfigured Google OAuth. Combined impact: full admin access
-              plus internal system exposure.
+              portal was reachable via misconfigured Google OAuth. Combined impact: full admin access.
               <span class="outcome">→ fix: server-side authz on every endpoint, subdomain access control, OAuth audience validation</span>
             </div>
             <span class="expand">click to expand</span>
@@ -747,16 +802,14 @@ footer em{color:var(--signal);font-style:normal}
 
           <article class="case" tabindex="0" role="button" aria-expanded="false">
             <div class="case-top">
-              <h3>Business Logic — Price Manipulation</h3>
+              <h3>Business Logic — Multi-Vector Price & Payment Bypass</h3>
               <span class="sev high">high</span>
             </div>
             <div class="surface">E-commerce checkout · payment flow</div>
-            <div class="chain">client-side price enforcement → tampered checkout request → payment bypass</div>
+            <div class="chain">client-side price enforcement + workflow bypass → tampered checkout → service fulfilment</div>
             <div class="detail">
-              Price and currency were validated client-side only. Tampering the checkout request
-              allowed arbitrary price modification and service fulfilment at a fraction of cost.
-              Also surfaced in multi-step payment flows where intermediate state was trusted.
-              <span class="outcome">→ fix: server-side price validation on every payment step, signed cart tokens</span>
+              Discovered multiple logic flaws: price and currency were validated client-side only, allowing arbitrary modification. Additionally, a multi-step checkout flow could be bypassed to force order fulfilment without successful payment.
+              <span class="outcome">→ fix: server-side price validation, signed cart tokens, strict state-machine enforcement on payment steps</span>
             </div>
             <span class="expand">click to expand</span>
           </article>
@@ -770,8 +823,7 @@ footer em{color:var(--signal);font-style:normal}
             <div class="chain">indirect injection → system prompt disclosure → malicious output</div>
             <div class="detail">
               System prompts exposed in request/response traffic. A crafted input jailbroke the
-              RAG model into producing malware code and dark-web information. No input or output
-              guardrails.
+              RAG model into producing malware code and dark-web information. No input or output guardrails were present.
               <span class="outcome">→ fix: input filtering, prompt isolation, output validation and retest</span>
             </div>
             <span class="expand">click to expand</span>
@@ -785,48 +837,33 @@ footer em{color:var(--signal);font-style:normal}
             <div class="surface">Login flow · static assets · error pages</div>
             <div class="chain">verbose errors + exposed index-of + admin skeleton loader → internal data leak</div>
             <div class="detail">
-              Login flow leaked user existence and internal identifiers. Directory listings
-              exposed file structures; an exposed admin skeleton loader revealed unreleased
-              UI routes and internal endpoints. Combined, attackers could map the backend
-              without authentication.
+              Login flow leaked user existence and internal identifiers. Directory listings exposed file structures; an exposed admin skeleton loader revealed unreleased UI routes and internal endpoints.
               <span class="outcome">→ fix: generic error responses, disable directory listing, gate admin skeleton behind auth</span>
             </div>
             <span class="expand">click to expand</span>
           </article>
 
-          <article class="case" tabindex="0" role="button" aria-expanded="false">
-            <div class="case-top">
-              <h3>Stored XSS &amp; Input Validation Failures</h3>
-              <span class="sev high">medium</span>
-            </div>
-            <div class="surface">Web application · multiple input points</div>
-            <div class="chain">unvalidated input → stored XSS → session hijack vector</div>
-            <div class="detail">
-              Multiple user-controlled inputs lacked output encoding. Stored payloads executed
-              in other users' sessions, creating a session hijack path. Delivered with a working
-              PoC per affected input.
-              <span class="outcome">→ fix: context-aware output encoding, CSP headers, input sanitization</span>
-            </div>
-            <span class="expand">click to expand</span>
-          </article>
-
         </div>
 
+        <!-- CREATIVE "MORE FINDINGS" BLOCK -->
         <div class="case-note">
-          <b>Also reported:</b> DoS vectors · EXIF metadata leakage · weak security headers ·
-          authentication bypass on protected guide pages · unauthorized access to internal dashboards.
+          <b class="more-count">+ 20 Additional Validated Findings</b>
+          Beyond the selected chains above, my private reports include dozens of other vulnerabilities: extensive business logic abuse paths, race conditions, advanced IDOR chains, CSRF, EXIF metadata leakage, weak security headers, and unauthorized internal dashboard access. 
+          <br><br>
+          <em>Full portfolio of findings available under NDA upon request.</em>
         </div>
+
       </div>
     </section>
 
-    <!-- PHASE 04 — API & AI -->
-    <section class="phase" id="api">
+    <!-- PHASE 04 — PROJECTS -->
+    <section class="phase" id="projects">
       <span class="phase-num">04</span>
       <div class="phase-inner reveal">
-        <div class="phase-label">Phase 04 — API &amp; AI testing · projects</div>
+        <div class="phase-label">Phase 04 — Projects & Research</div>
         <h2 class="phase-title">Built, not just <em>read.</em></h2>
         <p class="phase-note">
-          Tooling and lab work outside paid engagements. Each project maps to a skill in the catalog.
+          Tooling, lab work, and published research outside of paid client engagements.
         </p>
 
         <div class="works">
@@ -854,11 +891,11 @@ footer em{color:var(--signal);font-style:normal}
       </div>
     </section>
 
-    <!-- PHASE 05 -->
-    <section class="phase" id="pentest">
+    <!-- PHASE 05 — EXPERIENCE -->
+    <section class="phase" id="experience">
       <span class="phase-num">05</span>
       <div class="phase-inner reveal">
-        <div class="phase-label">Phase 05 — Penetration testing</div>
+        <div class="phase-label">Phase 05 — Experience</div>
         <h2 class="phase-title">Where the work <em>happened.</em></h2>
         <p class="phase-note">Client names withheld under NDA. Anonymised detail in Phase 03.</p>
 
@@ -909,11 +946,11 @@ footer em{color:var(--signal);font-style:normal}
       </div>
     </section>
 
-    <!-- PHASE 06 -->
-    <section class="phase" id="hardening">
+    <!-- PHASE 06 — CERTS -->
+    <section class="phase" id="certs">
       <span class="phase-num">06</span>
       <div class="phase-inner reveal">
-        <div class="phase-label">Phase 06 — Hardening · credentials</div>
+        <div class="phase-label">Phase 06 — Certifications</div>
         <h2 class="phase-title">Certifications, labs, <em>education.</em></h2>
 
         <div class="two-col">
@@ -954,15 +991,14 @@ footer em{color:var(--signal);font-style:normal}
       </div>
     </section>
 
-    <!-- PHASE 07 -->
-    <section class="phase" id="reporting">
+    <!-- PHASE 07 — CONTACT -->
+    <section class="phase" id="contact">
       <span class="phase-num">07</span>
       <div class="phase-inner reveal">
-        <div class="phase-label">Phase 07 — Reporting</div>
+        <div class="phase-label">Phase 07 — Contact</div>
         <h2 class="phase-title">Send the report. <em>Start the retest.</em></h2>
         <p class="phase-note">
-          Open to junior pentester roles — onsite Surat, remote, or relocation.
-          Email is fastest.
+          Currently working as a Junior Penetration Tester. Open to new opportunities, freelance VAPT engagements, and collaborations. Email is fastest.
         </p>
 
         <div class="contact-grid">
@@ -972,7 +1008,7 @@ footer em{color:var(--signal);font-style:normal}
           <div class="contact-item"><small>github</small><a href="https://github.com/sanket77448" target="_blank" rel="noopener">github.com/sanket77448</a></div>
         </div>
 
-        <div style="margin-top:var(--s-4);display:flex;flex-wrap:wrap;gap:var(--s-1)">
+        <div style="margin-top:var(--s-4);display:flex;flex-wrap:wrap;gap:var(--s-2)">
           <a href="mailto:sanketvmatholiya@gmail.com" class="btn btn-solid">Email me →</a>
           <a href="Sanket_Matholiya_Resume.pdf" download="Sanket_Matholiya_Resume.pdf" target="_blank" class="btn btn-line">Download CV</a>
         </div>
@@ -980,28 +1016,25 @@ footer em{color:var(--signal);font-style:normal}
     </section>
 
     <footer>
-      <span>Phase-driven portfolio · <em>Sanket V. Matholiya</em> · Surat</span>
-      <span>Built with security-audit · ui-design-system · frontend-design · accessibility-auditor</span>
-      <span>made by discord.gg/nullstate :)</span>
+      <span>Phase-driven portfolio · <b>Sanket V. Matholiya</b></span>
+      <span>Surat, Gujarat, India</span>
     </footer>
 
   </main>
 </div>
 
 <script>
-/* ============================================================
-   NAVIGATION — Fixed anchor link smooth scrolling
-   ============================================================ */
+/* NAV */
 document.querySelectorAll('a[href^="#"]').forEach(anchor => {
   anchor.addEventListener('click', function (e) {
     e.preventDefault();
     const targetId = this.getAttribute('href');
     const targetElement = document.querySelector(targetId);
-    
     if (targetElement) {
-      targetElement.scrollIntoView({ behavior: 'smooth', block: 'start' });
-      
-      // Manually update active state to prevent delay
+      const headerOffset = window.innerWidth <= 860 ? 60 : 0;
+      const elementPosition = targetElement.getBoundingClientRect().top;
+      const offsetPosition = elementPosition + window.scrollY - headerOffset;
+      window.scrollTo({ top: offsetPosition, behavior: 'smooth' });
       document.querySelectorAll('.rail-link').forEach(link => link.classList.remove('active'));
       const correspondingLink = document.querySelector(`.rail-link[href="${targetId}"]`);
       if(correspondingLink) correspondingLink.classList.add('active');
@@ -1009,9 +1042,7 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
   });
 });
 
-/* ============================================================
-   SKILL FILTER
-   ============================================================ */
+/* FILTER */
 const filters = document.querySelectorAll('.filter');
 const skills = document.querySelectorAll('.skill');
 const countEl = document.getElementById('catalogCount');
@@ -1023,9 +1054,7 @@ function applyFilter(cat){
     card.hidden = !show;
     if(show) visible++;
   });
-  if(countEl){
-    countEl.innerHTML = `<b>${visible}</b> skill${visible === 1 ? '' : 's'} shown`;
-  }
+  if(countEl) countEl.innerHTML = `<b>${visible}</b> skill${visible === 1 ? '' : 's'} shown`;
 }
 
 filters.forEach(btn => {
@@ -1034,12 +1063,9 @@ filters.forEach(btn => {
     applyFilter(btn.dataset.cat);
   });
 });
+applyFilter('ai');
 
-applyFilter('security');
-
-/* ============================================================
-   CASE EXPAND
-   ============================================================ */
+/* CASES */
 document.querySelectorAll('.case').forEach(card => {
   const toggle = () => {
     const open = card.classList.toggle('open');
@@ -1053,42 +1079,26 @@ document.querySelectorAll('.case').forEach(card => {
   });
 });
 
-/* ============================================================
-   SCROLL REVEAL
-   ============================================================ */
+/* REVEAL */
 const io = new IntersectionObserver(entries => {
   for(const e of entries){
-    if(e.isIntersecting){
-      e.target.classList.add('in');
-      io.unobserve(e.target);
-    }
+    if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); }
   }
 }, { threshold: 0.08 });
-
 document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+setTimeout(() => { document.querySelectorAll('.reveal:not(.in)').forEach(el => el.classList.add('in')); }, 2000);
 
-/* Safety fallback */
-setTimeout(() => {
-  document.querySelectorAll('.reveal:not(.in)').forEach(el => el.classList.add('in'));
-}, 2200);
-
-/* ============================================================
-   SCROLL SPY
-   ============================================================ */
+/* SPY */
 const sections = [...document.querySelectorAll('section.phase[id]')];
 const railLinks = [...document.querySelectorAll('.rail-link')];
-
 const spy = new IntersectionObserver(entries => {
   entries.forEach(entry => {
     if(entry.isIntersecting){
       const id = entry.target.id;
-      railLinks.forEach(link => {
-        link.classList.toggle('active', link.getAttribute('href') === '#' + id);
-      });
+      railLinks.forEach(link => link.classList.toggle('active', link.getAttribute('href') === '#' + id));
     }
   });
-}, { rootMargin: '-40% 0px -55% 0px' });
-
+}, { rootMargin: '-20% 0px -60% 0px' });
 sections.forEach(s => spy.observe(s));
 </script>
 </body>
